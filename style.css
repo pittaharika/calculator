@@ -1,0 +1,24 @@
+*{
+     margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: sans-serif;
+      cursor: pointer;
+}
+body{
+       text-align: center;
+       color: #222;
+       padding: 60px;
+}
+.input{
+    padding: 5px;
+    margin: 10px;
+    text-align: center;
+}
+button{
+    padding: 10px;
+    margin: 5px;
+    border-radius: 1px solid grey;
+     background: linear-gradient(to right, #222121, #8a9093);
+    color: white;
+}
